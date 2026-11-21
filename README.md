@@ -1,6 +1,6 @@
 # localize
 
-**English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
+**English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Bahasa Indonesia](README.id.md)
 
 An [Agent Skills](https://agentskills.io) skill (works in Claude Code, Codex, Gemini CLI, OpenCode and other agents that support the format) for localizing websites, web apps, mobile apps and desktop software into other languages, with checks that keep the translation accurate.
 
