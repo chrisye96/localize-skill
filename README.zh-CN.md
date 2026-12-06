@@ -1,6 +1,6 @@
 # localize
 
-[English](README.md) | **简体中文** | [繁體中文](README.zh-TW.md)
+[English](README.md) | **简体中文** | [繁體中文](README.zh-TW.md) | [Bahasa Indonesia](README.id.md)
 
 一个 [Agent Skills](https://agentskills.io) skill（可在 Claude Code、Codex、Gemini CLI、OpenCode 以及其他支持该格式的 agent 中使用），用于把网站、Web 应用、移动应用和桌面软件本地化成其他语言，并通过一系列检查保证翻译准确。
 
